@@ -24,6 +24,9 @@
                     case "-":
                         wynik = a - b;
                         break;
+                    case "*":
+                        wynik = a * b;
+                        break;
                     default:
                         Console.WriteLine($"{op} - nieobsługiwany operator");
                         continue;

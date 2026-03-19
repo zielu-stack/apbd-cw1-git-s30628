@@ -27,6 +27,15 @@
                     case "*":
                         wynik = a * b;
                         break;
+                    case "/":
+                        if (b != 0)
+                        {
+                            wynik = a / b;
+                        } else {
+                            Console.WriteLine("Dzielenie przez 0!");
+                            continue;
+                        }
+                        break;
                     default:
                         Console.WriteLine($"{op} - nieobsługiwany operator");
                         continue;

@@ -62,4 +62,8 @@
             sum += item;
         return sum / t.Length;
     }
+
+	static double CalculateMax(double[] t){
+		
+	}
 }

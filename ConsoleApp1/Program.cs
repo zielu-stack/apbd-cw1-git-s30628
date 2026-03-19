@@ -54,4 +54,12 @@
             Console.WriteLine();
         }
     }
+
+    static double CalculateAverage(double[] t)
+    {
+        double sum = 0;
+        foreach (double item in t)
+            sum += item;
+        return sum / t.Length;
+    }
 }

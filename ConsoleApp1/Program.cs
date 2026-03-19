@@ -11,8 +11,23 @@
 
                 Console.Write("Podaj drugą liczbę: ");
                 double b = Convert.ToDouble(Console.ReadLine());
+                
+                Console.Write("Podaj operator (dodawanie lub odejmowanie): ");
+                string op = Console.ReadLine();
 
-                double wynik = a + b;
+                double wynik;
+                switch (op)
+                {
+                    case "+":
+                        wynik = a + b;
+                        break;
+                    case "-":
+                        wynik = a - b;
+                        break;
+                    default:
+                        Console.WriteLine($"{op} - nieobsługiwany operator");
+                        continue;
+                }
                 Console.WriteLine($"Wynik: {wynik}");
             }
             catch
